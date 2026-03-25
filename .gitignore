@@ -1,0 +1,9 @@
+#Terrafrom
+.terraform/
+*.tfstate
+*.tfstate.backup
+
+# system files
+*.zip
+*.gz
+*.log
